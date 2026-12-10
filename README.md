@@ -1,6 +1,6 @@
 # Jimmy Wire’s portfolio
 
-A responsive portfolio for [Jimmy Wire](https://github.com/JimtheCreator). It showcases the Watchers iOS and Android apps and backend, Wire’s restaurant payment demo, Outloud, and Fuata Capital.
+A responsive portfolio for [Jimmy Wire](https://github.com/JimtheCreator). It showcases Watchers, a market discovery app, alongside Wire’s restaurant payment demo, Outloud, and Fuata Capital.
 
 ## Preview
 

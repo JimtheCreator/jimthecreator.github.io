@@ -67,13 +67,12 @@
         <article class="feature project" aria-labelledby="watchers-title">
           <div class="project-heading">
             <h3 id="watchers-title">Watchers</h3>
-            <p>Real-time chart patterns, watchlists, and alerts for crypto and forex.</p>
+            <p>A market discovery app that scans forex and crypto across timeframes and alerts traders to emerging setups they might otherwise miss.</p>
           </div>
           <div class="showcase" data-tabs>
             <div class="switcher platform-switcher" aria-label="Watchers platforms" hidden>
               <button type="button" id="ios-tab" aria-controls="ios">iOS</button>
               <button type="button" id="android-tab" aria-controls="android">Android</button>
-              <button type="button" id="backend-tab" aria-controls="backend">Backend</button>
             </div>
             <div class="watch-view" id="ios" data-panel>
               <figure class="device-stage ios-stage">
@@ -87,7 +86,7 @@
               </figure>
               <div class="project-actions">
                 <a class="button button-paired button-play" href="./assets/watchers-ios-demo.mp4" data-play-demo><span>Play demo</span><span class="button-orb" aria-hidden="true"></span></a>
-                <span class="project-meta">SwiftUI · Unreleased</span>
+                <span class="project-meta">SwiftUI · In testing</span>
               </div>
             </div>
 
@@ -98,26 +97,20 @@
               </figure>
               <div class="project-actions">
                 <a class="quiet-link" href="https://x.com/wirebuilds/status/1968067510538006543">Demo on X</a>
-                <a class="quiet-link" href="https://www.producthunt.com/products/watchers">Product Hunt</a>
                 <a class="quiet-link" href="https://github.com/JimtheCreator/claw-android-app">Android source</a>
               </div>
               <p class="project-meta">Kotlin · Retrofit · OkHttp SSE · Room · Firebase</p>
             </div>
-
-            <div class="watch-view" id="backend" data-panel>
-              <ol class="backend-flow" aria-label="Watchers backend architecture">
-                <li><strong>Ingest</strong><span>Celery workers ingest market candles. Redis carries jobs and live events, and QuestDB stores candle history.</span></li>
-                <li><strong>Scan</strong><span>Workers detect chart patterns by timeframe. FastAPI serves charts over REST and streams updates over WebSockets.</span></li>
-                <li><strong>Deliver</strong><span>A Postgres outbox batches matching symbols and tracks delivery per device. Workers retry delivery through Firebase Cloud Messaging.</span></li>
-              </ol>
-            </div>
+          </div>
+          <div class="project-actions">
+            <a class="quiet-link" href="https://www.producthunt.com/products/watchers">Visit Watchers</a>
           </div>
         </article>
 
         <article class="feature project wire" aria-labelledby="wire-title">
           <div class="project-heading">
             <h3 id="wire-title">Wire</h3>
-            <p>Order and pay from your phone using the same QR code at the table.</p>
+            <p>Scan the table’s QR code to order, then scan it again to pay with M-Pesa or a debit card.</p>
           </div>
           <div class="wire-media" data-youtube="2BJYclPVs54">
             <a class="wire-poster" href="https://youtu.be/2BJYclPVs54" aria-label="Play the Wire product demo">
@@ -126,19 +119,9 @@
             </a>
           </div>
           <div class="project-actions">
-            <a class="quiet-link" href="https://youtu.be/2BJYclPVs54">Watch on YouTube</a>
+            <a class="quiet-link" href="https://youtu.be/2BJYclPVs54">Visit Wire</a>
             <span class="project-meta">Android · Java</span>
           </div>
-          <details class="architecture">
-            <summary><span>View architecture<span class="sr-only"> for Wire</span></span></summary>
-            <div class="architecture-content">
-              <dl class="architecture-notes">
-                <div><dt>Table identification</dt><dd>Both ordering and checkout start with the same QR code, which identifies the restaurant table.</dd></div>
-                <div><dt>Order placement</dt><dd>The first scan lets diners place an order from their phone against that table.</dd></div>
-                <div><dt>Bill settlement</dt><dd>After the meal, diners scan again to review the bill and settle it through the M-Pesa or debit card integration.</dd></div>
-              </dl>
-            </div>
-          </details>
         </article>
       </div>
 
@@ -148,16 +131,6 @@
             <div class="project-title-row"><h3 id="outloud-title">Outloud</h3><span class="status">In development</span></div>
             <p>A Mac workspace for audience research, finding content ideas, and drafting posts.</p>
           </div>
-          <details class="architecture">
-            <summary><span>View architecture<span class="sr-only"> for Outloud</span></span></summary>
-            <div class="architecture-content">
-              <dl class="architecture-notes">
-                <div><dt>Research pipeline</dt><dd>The native SwiftUI workspace sends a project brief to the FastAPI research service. Background workers collect and evaluate references so the Mac app can keep working while research runs.</dd></div>
-                <div><dt>Shared data, scoped results</dt><dd>A full-text SQLite corpus deduplicates public posts by source URL. Multiple projects can reuse the same post, while each keeps its own relevance decisions, saved references, and drafts.</dd></div>
-                <div><dt>Job reuse and cost control</dt><dd>Concurrent requests can share an existing collection job. Cached search results and tracked provider usage help avoid paying twice for the same work.</dd></div>
-              </dl>
-            </div>
-          </details>
           <a class="outloud-preview" href="https://tryoutloud.pages.dev/" aria-label="Visit Outloud">
             <img src="./assets/outloud-discover-screen.webp" alt="Outloud for Mac’s Discover screen, with research filters, project navigation, and a grid of reference posts" loading="lazy" width="1560" height="1029">
           </a>
@@ -171,16 +144,6 @@
             <div class="project-title-row"><h3 id="fuata-title">Fuata Capital</h3><span class="status">Interactive demo</span></div>
             <p>A virtual fitting room that lets shoppers share looks and get feedback before buying.</p>
           </div>
-          <details class="architecture">
-            <summary><span>View architecture<span class="sr-only"> for Fuata Capital</span></span></summary>
-            <div class="architecture-content">
-              <dl class="architecture-notes">
-                <div><dt>Shopper experience</dt><dd>The TypeScript showroom ranks sample looks from the shopper’s answers and presents prepared try-ons. The public demo uses a simulated checkout.</dd></div>
-                <div><dt>Sharing and attribution</dt><dd>A Cloudflare Worker serves branded poll links and previews, accepts votes within a time window, and brings visitors back to the retailer’s catalogue.</dd></div>
-                <div><dt>Persistence</dt><dd>Cloudflare D1 stores poll, vote, and storefront state. Drizzle migrations track schema changes across releases.</dd></div>
-              </dl>
-            </div>
-          </details>
           <a class="fuata-preview" href="https://fuata.capital/" aria-label="Explore the Fuata Capital virtual fitting room">
             <img src="./assets/fuata-try-on.webp" alt="Fuata Capital’s virtual fitting room showing a model in the selected stone jacket alongside a product rail with shoes, glasses, and a ring" width="1230" height="1149" loading="lazy">
           </a>
@@ -200,7 +163,7 @@
           <li>
             <div><h3>Watchers</h3><p class="experience-role">Founder &amp; Developer</p></div>
             <p class="experience-dates"><time datetime="2025-12">Dec 2025</time> – <time datetime="2026-02">Feb 2026</time></p>
-            <p>Built the platform for real-time chart pattern detection, scoring, and trader alerts.</p>
+            <p>Built automated market scans and real-time alerts so traders could spend less time searching for setups and more time evaluating them.</p>
           </li>
           <li>
             <div><h3>Livecode Technologies</h3><p class="experience-role">Backend Engineer · Contract</p></div>
@@ -239,7 +202,7 @@
         </div>
         <div class="about-copy" data-reveal>
           <p>I studied computer science at UWE Bristol. I build backend services and native apps, and take features through integration, testing, and deployment.</p>
-          <p>My recent work includes Outloud’s research pipeline and Fuata Capital’s virtual fitting room and shareable polls. Earlier, I built Watchers’ market-data and alert services and Wire’s Android payment integrations.</p>
+          <p>My recent work includes Outloud’s research pipeline and Fuata Capital’s virtual fitting room and shareable polls. Earlier, I built Watchers’ market scanner and Wire’s Android payment integrations.</p>
         </div>
       </div>
     </section>
@@ -251,7 +214,7 @@
         </div>
         <div class="stack-grid" data-reveal>
           <article><h3>Native apps</h3><p>iOS and macOS apps in SwiftUI. Android apps in Kotlin and Java.</p><ul class="tags"><li>Swift</li><li>SwiftUI</li><li>Kotlin</li><li>Java</li></ul></article>
-          <article><h3>Backend &amp; delivery</h3><p>APIs, payment integrations, background jobs, and cloud deploys.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>REST APIs</li><li>Celery</li><li>Git</li><li>CI/CD</li><li>Docker</li></ul></article>
+          <article id="backend"><h3>Backend &amp; delivery</h3><p>APIs, payment integrations, background jobs, and cloud deploys.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>REST APIs</li><li>Celery</li><li>Git</li><li>CI/CD</li><li>Docker</li></ul></article>
           <article><h3>Storage &amp; search</h3><p>Relational and event data, time-series storage, and semantic search.</p><ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>QuestDB</li><li>InfluxDB</li><li>Firebase</li><li>Redis</li><li>Pinecone</li><li>Elasticsearch</li></ul></article>
           <article id="applied-ai"><h3>Applied AI</h3><p>Retrieval, embeddings, computer vision, and pattern recognition.</p><ul class="tags"><li>LangChain</li><li>PyTorch</li><li>OpenCV</li><li>scikit-learn</li><li>RAG</li></ul></article>
         </div>
