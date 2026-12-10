@@ -1,12 +1,12 @@
-# Jimmy Wire’s portfolio
+# Jimmy’s portfolio
 
-A responsive portfolio for [Jimmy Wire](https://github.com/JimtheCreator). It showcases Watchers, a market discovery app, alongside Wire’s restaurant payment demo, Outloud, and Fuata Capital.
+A responsive portfolio for [Jimmy](https://github.com/JimtheCreator). It showcases Watchers, a trading analysis app, alongside Wire’s restaurant payment demo, Outloud, and Fuata Capital.
 
 ## Preview
 
 From the repository root, run `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/). The site uses plain HTML, CSS, and JavaScript and has no build step.
 
-Watchers uses the original silent onboarding clip from the iOS app. The Android launch images are from [Watchers on Product Hunt](https://www.producthunt.com/products/watchers). The Wire player loads YouTube only after a visitor clicks the poster.
+The Watchers iOS walkthrough was captured in the iPhone Simulator using the app’s preview data. The Android launch images are from [Watchers on Product Hunt](https://www.producthunt.com/products/watchers). The Wire player loads YouTube only after a visitor clicks the poster.
 
 ## GitHub Pages
 

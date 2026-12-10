@@ -140,7 +140,28 @@ reveal(document.querySelector(".portrait"), 26, 950);
 const portrait = document.querySelector(".portrait-stage");
 const heroArt = document.querySelector(".hero-art");
 const header = document.querySelector(".site-header");
+const menu = header.querySelector(".menu-button");
 const navLinks = [...document.querySelectorAll(".site-nav a")];
+const mobileNav = window.matchMedia("(max-width: 680px)");
+
+function setMenuOpen(open) {
+  header.toggleAttribute("data-menu-open", open);
+  menu.setAttribute("aria-expanded", String(open));
+}
+
+header.setAttribute("data-menu-ready", "");
+menu.hidden = false;
+menu.addEventListener("click", () => setMenuOpen(menu.getAttribute("aria-expanded") === "false"));
+mobileNav.addEventListener("change", () => setMenuOpen(false));
+document.addEventListener("click", (event) => {
+  if (!header.contains(event.target) || event.target.closest(".site-nav a")) setMenuOpen(false);
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && header.hasAttribute("data-menu-open")) {
+    setMenuOpen(false);
+    menu.focus();
+  }
+});
 const sections = navLinks.map((link) => document.querySelector(link.hash));
 let activeSection = -1;
 let lastDepth = -1;

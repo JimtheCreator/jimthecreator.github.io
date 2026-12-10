@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#cbd0dd">
-  <meta name="description" content="Jimmy Wire, software engineer and founder in Mombasa, Kenya. Explore Watchers, Wire, Outloud, and Fuata Capital.">
+  <meta name="description" content="Jimmy, software engineer in Mombasa, Kenya. Explore Watchers, Wire, Outloud, and Fuata Capital.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Jimmy Wire | Software Engineer">
+  <meta property="og:title" content="Jimmy | Software Engineer">
   <meta property="og:description" content="Native apps, payments, and the systems behind them.">
-  <title>Jimmy Wire | Software Engineer</title>
+  <title>Jimmy | Software Engineer</title>
   <link rel="icon" href="./assets/favicon.png" type="image/png">
   <link rel="preload" href="./assets/inter-display-semibold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css">
@@ -18,8 +18,9 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-layout">
-      <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">jw.</span><span class="wordmark-name">Jimmy Wire</span></a>
-      <nav class="site-nav" aria-label="Main navigation">
+      <a class="wordmark" href="#top"><img class="brand-mark" src="./assets/favicon.png" width="36" height="36" alt=""><span>Jimmy</span></a>
+      <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" hidden><span aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
         <a href="#about">About</a>
@@ -33,14 +34,14 @@
     <section class="hero" aria-labelledby="intro">
       <div class="shell hero-layout">
         <div class="hero-copy">
-          <p class="hero-kicker">Hey, I’m Jimmy Wire</p>
+          <p class="hero-kicker">Hey, I’m Jimmy</p>
           <h1 id="intro">Software <br>engineer</h1>
         </div>
         <div class="hero-art">
           <span class="hero-display" aria-hidden="true">ENGINEER</span>
           <figure class="portrait">
             <div class="portrait-stage">
-              <img src="./assets/jimmy-wire-original.webp" alt="Jimmy Wire wearing a grey beanie, glasses, and a white hoodie" fetchpriority="high" width="1280" height="1231">
+              <img src="./assets/jimmy-wire-original.webp" alt="Portrait of Jimmy" fetchpriority="high" width="1280" height="1231">
             </div>
           </figure>
           <a class="hero-chip native-chip" href="#ios">Native apps</a>
@@ -67,7 +68,7 @@
         <article class="feature project" aria-labelledby="watchers-title">
           <div class="project-heading">
             <h3 id="watchers-title">Watchers</h3>
-            <p>A market discovery app that scans forex and crypto across timeframes and alerts traders to emerging setups they might otherwise miss.</p>
+            <p>A trading analysis app that finds emerging setups in forex and crypto. Scan across timeframes, inspect patterns on the chart, and set alerts for the setups you follow.</p>
           </div>
           <div class="showcase" data-tabs>
             <div class="switcher platform-switcher" aria-label="Watchers platforms" hidden>
@@ -78,15 +79,15 @@
               <figure class="device-stage ios-stage">
                 <div class="device-halo" aria-hidden="true"></div>
                 <div class="iphone">
-                  <video aria-label="Watchers iOS onboarding demo" width="1206" height="2622" controls muted playsinline preload="none" poster="./assets/watchers-ios-poster.webp">
+                  <video aria-label="Watchers iOS walkthrough showing pattern discovery, charts, alerts, and watchlists" width="720" height="1566" controls muted playsinline preload="none" poster="./assets/watchers-ios-poster.webp">
                     <source src="./assets/watchers-ios-demo.mp4" type="video/mp4">
                   </video>
                   <span class="dynamic-island" aria-hidden="true"></span>
                 </div>
               </figure>
               <div class="project-actions">
-                <a class="button button-paired button-play" href="./assets/watchers-ios-demo.mp4" data-play-demo><span>Play demo</span><span class="button-orb" aria-hidden="true"></span></a>
-                <span class="project-meta">SwiftUI</span>
+                <a class="button button-paired button-play" href="./assets/watchers-ios-demo.mp4" data-play-demo><span>Play walkthrough</span><span class="button-orb" aria-hidden="true"></span></a>
+                <span class="project-meta">30 sec · Sample data</span>
               </div>
             </div>
 
@@ -97,6 +98,7 @@
               </figure>
               <div class="project-actions">
                 <a class="quiet-link" href="https://x.com/wirebuilds/status/1968067510538006543">Demo on X</a>
+                <a class="quiet-link" href="https://github.com/JimtheCreator/watchers-android">Android source</a>
               </div>
               <p class="project-meta">Kotlin · Retrofit · OkHttp SSE · Room · Firebase</p>
             </div>
@@ -128,7 +130,7 @@
         <article class="feature project single-project" aria-labelledby="outloud-title">
           <div class="project-heading">
             <div class="project-title-row"><h3 id="outloud-title">Outloud</h3><span class="status">In development</span></div>
-            <p>A macOS app that helps software teams find potential customers, see what gets their attention, and turn real conversations into marketing content.</p>
+            <p>Marketing intelligence for indie software teams. Find customer conversations on Reddit and X, see which topics drive engagement, and use that research to draft posts.</p>
           </div>
           <a class="outloud-preview" href="https://tryoutloud.xyz/" aria-label="Visit Outloud">
             <img src="./assets/outloud-discover-screen.webp" alt="Outloud for Mac’s Discover screen, with research filters, project navigation, and a grid of reference posts" loading="lazy" width="1560" height="1029">
@@ -162,7 +164,7 @@
           <li>
             <div><h3>Watchers</h3><p class="experience-role">Founder &amp; Developer</p></div>
             <p class="experience-dates"><time datetime="2025-12">Dec 2025</time> – <time datetime="2026-02">Feb 2026</time></p>
-            <p>Built automated market scans and real-time alerts so traders could spend less time searching for setups and more time evaluating them.</p>
+            <p>Built Watchers’ multi-timeframe pattern scanner, interactive charts, and real-time pattern and price alerts.</p>
           </li>
           <li>
             <div><h3>Livecode Technologies</h3><p class="experience-role">Backend Engineer · Contract</p></div>
@@ -215,9 +217,9 @@
           <article><h3>Native apps</h3><p>iOS and macOS apps in SwiftUI. Android apps in Kotlin and Java.</p><ul class="tags"><li>Swift</li><li>SwiftUI</li><li>Kotlin</li><li>Java</li></ul></article>
           <article id="backend"><h3>Backend &amp; delivery</h3><p>APIs, payment integrations, background jobs, and cloud deploys.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>REST APIs</li><li>Celery</li><li>Git</li><li>CI/CD</li><li>Docker</li></ul></article>
           <article><h3>Storage &amp; search</h3><p>Relational and event data, time-series storage, and semantic search.</p><ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>QuestDB</li><li>InfluxDB</li><li>Firebase</li><li>Redis</li><li>Pinecone</li><li>Elasticsearch</li></ul></article>
-          <article id="applied-ai"><h3>Applied AI</h3><p>Retrieval, embeddings, computer vision, and pattern recognition.</p><ul class="tags"><li>LangChain</li><li>PyTorch</li><li>OpenCV</li><li>scikit-learn</li><li>RAG</li></ul></article>
+          <article id="applied-ai"><h3>Applied AI</h3><p>Retrieval, embeddings, computer vision, and sequence modeling.</p><ul class="tags"><li>LangChain</li><li>PyTorch</li><li>OpenCV</li><li>LSTM</li><li>RNN</li><li>RAG</li></ul></article>
         </div>
-        <div class="stack-note" id="iot"><strong>IoT</strong><p>Local-network discovery and control for smart TVs.</p></div>
+        <div class="stack-note" id="iot"><strong>IoT</strong><p>Local-network device control and sensor-based interfaces for hand gestures and contactless biometrics.</p></div>
       </div>
     </section>
   </main>
@@ -229,7 +231,7 @@
         <a class="email-link" href="mailto:wirebuilds@icloud.com">wirebuilds@icloud.com</a>
       </div>
       <div class="footer-bottom">
-        <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">jw.</span><span>Jimmy Wire</span></a>
+        <a class="wordmark" href="#top"><img class="brand-mark" src="./assets/favicon.png" width="36" height="36" alt=""><span>Jimmy</span></a>
         <nav class="socials" aria-label="Social profiles">
           <a href="https://www.linkedin.com/in/jimmywire/" aria-label="LinkedIn"><img src="./assets/linkedin-icon.png" alt="" width="22" height="20"></a>
           <a href="https://x.com/wirebuilds" aria-label="X"><img src="./assets/x-icon.png" alt="" width="20" height="20"></a>
