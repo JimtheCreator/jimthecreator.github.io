@@ -76,10 +76,26 @@
               <button type="button" id="ios-tab" aria-controls="ios">iOS</button>
               <button type="button" id="android-tab" aria-controls="android">Android</button>
             </div>
-            <div class="watch-view backend-view" id="watchers-backend" data-panel>
-              <p>Watchers ingests forex and crypto prices, scans multiple timeframes for technical setups, and sends price and pattern alerts. Its API serves chart history, live prices, pattern matches, and watchlists to the mobile apps.</p>
-              <p class="project-meta">FastAPI · Celery · Redis · QuestDB · PostgreSQL</p>
-              <div class="project-actions"><a class="quiet-link" href="https://github.com/JimtheCreator/watchers-backend">Backend source</a></div>
+            <div class="watch-view" id="watchers-backend" data-panel>
+              <figure class="backend-flow" role="img" aria-label="Watchers backend connects to iOS through the current v2 API and Android through the legacy v1 API.">
+                <div class="flow-core">
+                  <span class="flow-server" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span>Watchers backend</span>
+                </div>
+                <div class="flow-clients">
+                  <div class="flow-client flow-client-current">
+                    <span class="flow-phone" aria-hidden="true"></span>
+                    <span><strong>iOS</strong><small>API v2 · Current</small></span>
+                  </div>
+                  <div class="flow-client">
+                    <span class="flow-phone" aria-hidden="true"></span>
+                    <span><strong>Android</strong><small>API v1 · Legacy</small></span>
+                  </div>
+                </div>
+              </figure>
+              <div class="project-actions">
+                <a class="button button-paired" href="https://github.com/JimtheCreator/watchers-backend"><span>Explore backend</span><span class="button-orb" aria-hidden="true"></span></a>
+              </div>
             </div>
             <div class="watch-view" id="ios" data-panel>
               <figure class="device-stage ios-stage">
@@ -102,9 +118,10 @@
                 <div class="android-shot"><img src="./assets/watchers-android-analysis.webp" alt="Watchers Android trendline analysis" width="577" height="1250" loading="lazy"></div>
                 <div class="android-shot"><img src="./assets/watchers-android-alerts.webp" alt="Watchers Android pattern alerts" width="577" height="1250" loading="lazy"></div>
               </figure>
+              <p class="project-meta platform-note">This Android build uses the legacy v1 API.</p>
               <div class="project-actions">
-                <a class="quiet-link" href="https://x.com/wirebuilds/status/1968067510538006543">Demo on X</a>
-                <a class="quiet-link" href="https://github.com/JimtheCreator/watchers-android">Android source</a>
+                <a class="button button-paired button-play" href="https://x.com/wirebuilds/status/1968067510538006543"><span>Watch demo on X</span><span class="button-orb" aria-hidden="true"></span></a>
+                <a class="button button-secondary" href="https://github.com/JimtheCreator/watchers-android">View source</a>
               </div>
               <p class="project-meta">Kotlin · Retrofit · OkHttp SSE · Room · Firebase</p>
             </div>
@@ -138,10 +155,10 @@
             <div class="project-title-row"><h3 id="outloud-title">Outloud</h3><span class="status">In development</span></div>
             <p>It helps indie developers market their apps. Use real customer conversations and engagement data to see which topics resonate, then turn that research into videos, images, and social posts.</p>
           </div>
-          <a class="outloud-preview" href="https://tryoutloud.xyz/" aria-label="Visit Outloud">
+          <a class="outloud-preview" href="https://tryoutloud.pages.dev/" aria-label="Visit Outloud">
             <img src="./assets/outloud-discover-screen.webp" alt="Outloud for Mac’s Discover screen, with research filters, project navigation, and a grid of reference posts" loading="lazy" width="1560" height="1029">
           </a>
-          <div class="project-actions"><a class="quiet-link" href="https://tryoutloud.xyz/">Visit Outloud</a></div>
+          <div class="project-actions"><a class="quiet-link" href="https://tryoutloud.pages.dev/">Visit Outloud</a></div>
         </article>
       </div>
 
