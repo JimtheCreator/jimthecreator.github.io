@@ -71,9 +71,14 @@
             <p>A trading analysis app that finds emerging setups in forex and crypto. Scan across timeframes, inspect patterns on the chart, and set alerts for the setups you follow.</p>
           </div>
           <div class="showcase" data-tabs>
-            <div class="switcher platform-switcher" aria-label="Watchers platforms" hidden>
+            <div class="switcher platform-switcher" aria-label="Watchers project views" hidden>
+              <button type="button" id="watchers-backend-tab" aria-controls="watchers-backend">Backend</button>
               <button type="button" id="ios-tab" aria-controls="ios">iOS</button>
               <button type="button" id="android-tab" aria-controls="android">Android</button>
+            </div>
+            <div class="watch-view backend-view" id="watchers-backend" data-panel>
+              <p>Watchers ingests forex and crypto prices, scans multiple timeframes for technical setups, and sends price and pattern alerts. Its API serves chart history, live prices, pattern matches, and watchlists to the mobile apps.</p>
+              <p class="project-meta">FastAPI · Celery · Redis · QuestDB · PostgreSQL</p>
             </div>
             <div class="watch-view" id="ios" data-panel>
               <figure class="device-stage ios-stage">

@@ -443,6 +443,13 @@ p { color: var(--muted); line-height: 1.62; }
 .project-actions + .project-meta { margin-top: .3rem; }
 .status { padding: .21rem .55rem; border-radius: 20px; background: #eef0f8; }
 .watch-view:not([hidden]) + .watch-view { margin-top: .8rem; }
+.backend-view {
+  padding: clamp(.9rem, 2.1vw, 1.3rem);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--page);
+}
+.backend-view .project-meta { margin-top: .55rem; }
 .tags {
   display: flex;
   flex-wrap: wrap;
