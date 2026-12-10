@@ -6,7 +6,7 @@ A responsive portfolio for [Jimmy](https://github.com/JimtheCreator). It showcas
 
 From the repository root, run `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/). The site uses plain HTML, CSS, and JavaScript and has no build step.
 
-The Watchers iOS walkthrough was captured in the iPhone Simulator using the app’s preview data. The Android launch images are from [Watchers on Product Hunt](https://www.producthunt.com/products/watchers). The Wire player loads YouTube only after a visitor clicks the poster.
+The Watchers iOS walkthrough is one continuous capture from the iPhone Simulator, using historical examples with animated tap cues. The Android launch images are from [Watchers on Product Hunt](https://www.producthunt.com/products/watchers). The Wire player loads YouTube only after a visitor clicks the poster.
 
 ## GitHub Pages
 
